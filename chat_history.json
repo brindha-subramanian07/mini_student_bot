@@ -4,5 +4,21 @@
     },
     {
         "bot": "Hello! I am StudyBuddy."
+    },
+    {
+        "user": "students summary",
+        "timestamp": "27-11-2026 11:21:37 AM"
+    },
+    {
+        "bot": "I'm sorry, I couldn't understand your request. Could you please rephrase it?",
+        "timestamp": "27-11-2026 11:21:37 AM"
+    },
+    {
+        "user": "exit",
+        "timestamp": "27-11-2026 11:23:42 AM"
+    },
+    {
+        "bot": "I'm sorry, I couldn't understand your request. Could you please rephrase it?",
+        "timestamp": "27-11-2026 11:23:42 AM"
     }
 ]
